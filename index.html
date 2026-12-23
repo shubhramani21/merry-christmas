@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>For Cara</title>
+  <meta name="theme-color" content="#fbf4ea" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 32'%3E%3Cg fill='%23e29a95'%3E%3Cpath d='M20 15C14 2 2 0 3 9c1 6 9 8 17 7z'/%3E%3Cpath d='M20 15C26 2 38 0 37 9c-1 6-9 8-17 7z'/%3E%3Cpath d='M20 17c-7 0-14 5-11 11 3 4 9-3 11-10z'/%3E%3Cpath d='M20 17c7 0 14 5 11 11-3 4-9-3-11-10z'/%3E%3C/g%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Nunito:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div id="flutter" aria-hidden="true"></div>
+
+  <!-- Opening screen -->
+  <section id="intro" class="intro">
+    <div class="lights" aria-hidden="true"></div>
+    <p class="intro-line" id="openingLine"></p>
+    <h1 class="intro-name">For <span id="herNameIntro"></span></h1>
+    <button class="gift" id="gift" aria-label="Open your gift">
+      <span class="gift-lid"><span class="bow"></span></span>
+      <span class="gift-body"></span>
+    </button>
+    <p class="hint">tap the gift to open</p>
+  </section>
+
+  <!-- The gift -->
+  <main id="main" hidden>
+    <header class="hero">
+      <div class="lights" aria-hidden="true"></div>
+      <p class="eyebrow">Merry Christmas</p>
+      <h1><span id="herName"></span> <span class="hero-bfly" data-butterfly="rose"></span></h1>
+      <p class="sub">I made this for you. Scroll down slowly.</p>
+      <div class="scroll-cue" aria-hidden="true">&#8595;</div>
+    </header>
+
+    <section class="section reveal" id="letterSection">
+      <h2>A letter for you</h2>
+      <button class="envelope" id="envelope" aria-label="Open the letter">
+        <span class="env-flap"></span>
+        <span class="env-seal" data-butterfly="cream"></span>
+        <span class="env-label">tap to open</span>
+      </button>
+      <article class="letter" id="letter" hidden>
+        <div id="letterBody"></div>
+        <p class="signoff"><span id="signoff"></span><br /><span class="sig" id="fromName"></span></p>
+      </article>
+    </section>
+
+    <section class="section reveal" id="photoSection">
+      <h2>Us</h2>
+      <div class="polaroids" id="photos"></div>
+    </section>
+
+    <section class="section reveal" id="storySection">
+      <h2>Our story</h2>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+
+    <section class="section reveal countdown-wrap" id="countdownSection">
+      <h2>Counting down</h2>
+      <div class="countdown" id="countdown">
+        <div><b id="cd-d">0</b><span>days</span></div>
+        <div><b id="cd-h">0</b><span>hours</span></div>
+        <div><b id="cd-m">0</b><span>mins</span></div>
+        <div><b id="cd-s">0</b><span>secs</span></div>
+      </div>
+      <p class="cd-label" id="meetLabel"></p>
+    </section>
+
+    <section class="section reveal" id="reasonSection">
+      <h2>Reasons I love you</h2>
+      <p class="small">tap a card</p>
+      <div class="reasons" id="reasons"></div>
+    </section>
+
+    <section class="section reveal" id="songSection">
+      <h2>Songs that are ours</h2>
+      <div class="songs" id="songs"></div>
+    </section>
+
+    <footer class="closing">
+      <div class="lights" aria-hidden="true"></div>
+      <div class="night-snow" aria-hidden="true"></div>
+      <div class="night-trees" aria-hidden="true"></div>
+      <span class="c-bfly c1" data-butterfly="gold"></span>
+      <span class="c-bfly c2" data-butterfly="rose"></span>
+      <span class="c-bfly c3" data-butterfly="cream"></span>
+      <h2 id="closing"></h2>
+      <button class="hearts-btn" id="heartsBtn">send a hug back</button>
+    </footer>
+  </main>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+  <script src="christmas.js"></script>
+</body>
+</html>
