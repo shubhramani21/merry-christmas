@@ -268,7 +268,7 @@ a.song:active { transform: scale(.98); }
 .polaroid:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - .5rem); }
 @media (min-width: 640px) { .polaroid:last-child:nth-child(odd) { grid-column: auto; width: auto; } }
 
-/* ---------- Cara and the schnauzer in the snow ---------- */
+/* ---------- the schnauzer in the snow ---------- */
 .snow-play { position: absolute; left: 0; right: 0; bottom: 0; height: 130px; z-index: 3; pointer-events: none; }
 .snow-play .actor { position: absolute; left: 0; bottom: 10px; pointer-events: auto; cursor: pointer; transform-origin: center bottom; will-change: transform; }
 .snow-play .actor.dog { bottom: 5px; z-index: 2; }
