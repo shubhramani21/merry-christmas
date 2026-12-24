@@ -271,10 +271,25 @@ a.song:active { transform: scale(.98); }
 /* ---------- the schnauzer in the snow ---------- */
 .snow-play { position: absolute; left: 0; right: 0; bottom: 0; height: 130px; z-index: 3; pointer-events: none; }
 .snow-play .actor { position: absolute; left: 0; bottom: 10px; pointer-events: auto; cursor: pointer; transform-origin: center bottom; will-change: transform; }
-.snow-play .actor.dog { bottom: 5px; z-index: 2; }
-.snow-play .frame { display: none; }
-.snow-play .frame.on { display: block; }
-.snow-play .frame svg { display: block; filter: drop-shadow(0 2px 0 rgba(20, 40, 35, .18)); }
+.snow-play .actor.dog { bottom: 2px; z-index: 2; width: 92px; }
+.snow-play .dog svg { display: block; width: 100%; height: auto; overflow: visible; }
+.dog .leg, .dog .tail { transform-origin: 0 0; }
+.dog .tail { animation: wag .45s ease-in-out infinite alternate; }
+.dog.run .tail { animation-duration: .22s; }
+.dog.run .leg { animation: stride .42s ease-in-out infinite; }
+.dog.run.zoom .leg { animation-duration: .24s; }
+.dog.run .leg.b { animation-delay: -.21s; }
+.dog.run.zoom .leg.b { animation-delay: -.12s; }
+.dog.run .torso { animation: bob .21s ease-in-out infinite alternate; }
+.dog.run.zoom .torso { animation-duration: .12s; }
+.dog.air .leg.a { transform: rotate(-32deg); }
+.dog.air .leg.b { transform: rotate(28deg); }
+.dog.air .shadow { opacity: .4; }
+.dog .head { transform-origin: 90px 28px; animation: look 6s ease-in-out infinite; }
+@keyframes stride { 0%, 100% { transform: rotate(24deg); } 50% { transform: rotate(-24deg); } }
+@keyframes wag { from { transform: rotate(-14deg); } to { transform: rotate(14deg); } }
+@keyframes bob { to { transform: translateY(-1.5px); } }
+@keyframes look { 0%, 70%, 100% { transform: rotate(0); } 78%, 90% { transform: rotate(-6deg); } }
 .snow-play .puff { position: absolute; bottom: 6px; width: 5px; height: 5px; border-radius: 50%; background: #fff; pointer-events: none; animation: puff .9s ease-out forwards; }
 @keyframes puff { to { transform: translate(var(--dx), -16px); opacity: 0; } }
 .snow-play .print { position: absolute; bottom: 6px; width: 5px; height: 2px; border-radius: 50%; background: rgba(120, 135, 140, .45); pointer-events: none; animation: melt 5s ease-in forwards; }
