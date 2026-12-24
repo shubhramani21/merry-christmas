@@ -267,3 +267,18 @@ a.song:active { transform: scale(.98); }
 /* an odd photo out sits centred on its own row */
 .polaroid:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - .5rem); }
 @media (min-width: 640px) { .polaroid:last-child:nth-child(odd) { grid-column: auto; width: auto; } }
+
+/* ---------- Cara and the schnauzer in the snow ---------- */
+.snow-play { position: absolute; left: 0; right: 0; bottom: 0; height: 130px; z-index: 3; pointer-events: none; }
+.snow-play .actor { position: absolute; left: 0; bottom: 10px; pointer-events: auto; cursor: pointer; transform-origin: center bottom; will-change: transform; }
+.snow-play .actor.dog { bottom: 5px; z-index: 2; }
+.snow-play .frame { display: none; }
+.snow-play .frame.on { display: block; }
+.snow-play .frame svg { display: block; filter: drop-shadow(0 2px 0 rgba(20, 40, 35, .18)); }
+.snow-play .puff { position: absolute; bottom: 6px; width: 5px; height: 5px; border-radius: 50%; background: #fff; pointer-events: none; animation: puff .9s ease-out forwards; }
+@keyframes puff { to { transform: translate(var(--dx), -16px); opacity: 0; } }
+.snow-play .print { position: absolute; bottom: 6px; width: 5px; height: 2px; border-radius: 50%; background: rgba(120, 135, 140, .45); pointer-events: none; animation: melt 5s ease-in forwards; }
+.snow-play .print.paw { width: 3px; bottom: 3px; }
+@keyframes melt { to { opacity: 0; } }
+.snow-play .play-heart { position: absolute; width: 16px; height: 15px; background: var(--heart) center / contain no-repeat; pointer-events: none; animation: playHeart 1.8s ease-out forwards; }
+@keyframes playHeart { 0% { transform: translateY(6px) scale(.5); opacity: 0; } 20% { opacity: 1; transform: translateY(0) scale(1); } 100% { transform: translateY(-30px); opacity: 0; } }
