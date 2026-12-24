@@ -119,8 +119,8 @@
   function heart() {
     const h = document.createElement("i");
     h.className = "play-heart";
-    h.style.left = `calc(50% + ${Math.round(Math.random() * 24 - 4)}px)`;
-    h.style.bottom = "112px";
+    h.style.left = 68 + Math.round(Math.random() * 14) + "px";
+    h.style.bottom = "74px";
     scene.appendChild(h);
     setTimeout(() => h.remove(), 1800);
   }

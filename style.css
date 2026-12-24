@@ -270,7 +270,7 @@ a.song:active { transform: scale(.98); }
 
 /* ---------- Cara and her schnauzer in the snow ---------- */
 .snow-play { position: absolute; left: 0; right: 0; bottom: 0; height: 150px; z-index: 3; pointer-events: none; }
-.snow-play .pair { position: absolute; left: 50%; bottom: 4px; width: 180px; transform: translateX(-50%); pointer-events: auto; cursor: pointer; }
+.snow-play .pair { position: absolute; left: 6px; bottom: 0; width: 118px; pointer-events: auto; cursor: pointer; }
 .snow-play .pair svg { display: block; width: 100%; height: auto; overflow: visible; }
 .pair .arm { transform-origin: 0 0; animation: pet 1.5s ease-in-out infinite alternate; }
 .pair .dhead { transform-origin: 90px 30px; animation: nuzzle 1.5s ease-in-out infinite alternate; }
