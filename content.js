@@ -91,7 +91,7 @@ const GIFT = {
     { file: "photos/us-3.jpg", caption: "sits as a very important place" },
     { file: "photos/us-7.jpg", caption: "our first picture together" },
     { file: "photos/us-8.jpg", caption: "just being ourselves" },
-    { file: "photos/us-6.jpg", caption: "the day i fell for you" },
+    { file: "photos/us-6.jpg", caption: "the night i caught feelings for you" },
   ],
 
   // ---- Countdown to when you see each other ----
