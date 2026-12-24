@@ -268,32 +268,17 @@ a.song:active { transform: scale(.98); }
 .polaroid:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - .5rem); }
 @media (min-width: 640px) { .polaroid:last-child:nth-child(odd) { grid-column: auto; width: auto; } }
 
-/* ---------- the schnauzer in the snow ---------- */
-.snow-play { position: absolute; left: 0; right: 0; bottom: 0; height: 130px; z-index: 3; pointer-events: none; }
-.snow-play .actor { position: absolute; left: 0; bottom: 10px; pointer-events: auto; cursor: pointer; transform-origin: center bottom; will-change: transform; }
-.snow-play .actor.dog { bottom: 2px; z-index: 2; width: 92px; }
-.snow-play .dog svg { display: block; width: 100%; height: auto; overflow: visible; }
-.dog .leg, .dog .tail { transform-origin: 0 0; }
-.dog .tail { animation: wag .45s ease-in-out infinite alternate; }
-.dog.run .tail { animation-duration: .22s; }
-.dog.run .leg { animation: stride .42s ease-in-out infinite; }
-.dog.run.zoom .leg { animation-duration: .24s; }
-.dog.run .leg.b { animation-delay: -.21s; }
-.dog.run.zoom .leg.b { animation-delay: -.12s; }
-.dog.run .torso { animation: bob .21s ease-in-out infinite alternate; }
-.dog.run.zoom .torso { animation-duration: .12s; }
-.dog.air .leg.a { transform: rotate(-32deg); }
-.dog.air .leg.b { transform: rotate(28deg); }
-.dog.air .shadow { opacity: .4; }
-.dog .head { transform-origin: 90px 28px; animation: look 6s ease-in-out infinite; }
-@keyframes stride { 0%, 100% { transform: rotate(24deg); } 50% { transform: rotate(-24deg); } }
-@keyframes wag { from { transform: rotate(-14deg); } to { transform: rotate(14deg); } }
-@keyframes bob { to { transform: translateY(-1.5px); } }
-@keyframes look { 0%, 70%, 100% { transform: rotate(0); } 78%, 90% { transform: rotate(-6deg); } }
-.snow-play .puff { position: absolute; bottom: 6px; width: 5px; height: 5px; border-radius: 50%; background: #fff; pointer-events: none; animation: puff .9s ease-out forwards; }
-@keyframes puff { to { transform: translate(var(--dx), -16px); opacity: 0; } }
-.snow-play .print { position: absolute; bottom: 6px; width: 5px; height: 2px; border-radius: 50%; background: rgba(120, 135, 140, .45); pointer-events: none; animation: melt 5s ease-in forwards; }
-.snow-play .print.paw { width: 3px; bottom: 3px; }
-@keyframes melt { to { opacity: 0; } }
+/* ---------- Cara and her schnauzer in the snow ---------- */
+.snow-play { position: absolute; left: 0; right: 0; bottom: 0; height: 150px; z-index: 3; pointer-events: none; }
+.snow-play .pair { position: absolute; left: 50%; bottom: 4px; width: 180px; transform: translateX(-50%); pointer-events: auto; cursor: pointer; }
+.snow-play .pair svg { display: block; width: 100%; height: auto; overflow: visible; }
+.pair .arm { transform-origin: 0 0; animation: pet 1.5s ease-in-out infinite alternate; }
+.pair .dhead { transform-origin: 90px 30px; animation: nuzzle 1.5s ease-in-out infinite alternate; }
+.pair .dtail { transform-origin: 0 0; animation: wag .28s ease-in-out infinite alternate; }
+.pair .chead { transform-origin: 51px 56px; animation: tilt 6s ease-in-out infinite; }
+@keyframes pet { from { transform: rotate(-5deg); } to { transform: rotate(3deg); } }
+@keyframes nuzzle { from { transform: rotate(-7deg); } to { transform: rotate(-1deg); } }
+@keyframes wag { from { transform: rotate(-16deg); } to { transform: rotate(14deg); } }
+@keyframes tilt { 0%, 60%, 100% { transform: rotate(0); } 70%, 88% { transform: rotate(5deg); } }
 .snow-play .play-heart { position: absolute; width: 16px; height: 15px; background: var(--heart) center / contain no-repeat; pointer-events: none; animation: playHeart 1.8s ease-out forwards; }
 @keyframes playHeart { 0% { transform: translateY(6px) scale(.5); opacity: 0; } 20% { opacity: 1; transform: translateY(0) scale(1); } 100% { transform: translateY(-30px); opacity: 0; } }
