@@ -141,7 +141,19 @@
     }, 1400);
   });
 
-  $("heartsBtn").addEventListener("click", (e) => burst(e.clientX, e.clientY, 14));
+  // when she taps "send a hug back", it quietly fills in Shubh's Google Form, which emails him
+  const HUG_FORM = "https://docs.google.com/forms/d/e/1FAIpQLSdSbsD8nUF0CrmcXEW5lyP4bqcKIpJv6IxAaIlAImBTzs1RVg/formResponse";
+  let hugs = 0, lastHug = 0;
+  $("heartsBtn").addEventListener("click", (e) => {
+    burst(e.clientX, e.clientY, 14);
+    hugs++;
+    const now = Date.now();
+    if (now - lastHug < 5000) return; // at most one email every few seconds
+    lastHug = now;
+    const msg = hugs === 1 ? "Cara sent you a hug" : `Cara sent you a hug (${hugs} hugs so far)`;
+    const body = new URLSearchParams({ "entry.538132720": msg });
+    fetch(HUG_FORM, { method: "POST", mode: "no-cors", body, keepalive: true }).catch(() => {});
+  });
 
   $("envelope").addEventListener("click", () => {
     $("envelope").remove();
