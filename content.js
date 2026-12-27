@@ -96,7 +96,7 @@ const GIFT = {
 
   // ---- Countdown to when you see each other ----
   //  3 January 2027, 12:00 am, Adelaide time (+10:30 = Adelaide in summer)
-  meetDate: "2027-01-03T00:00:00+10:30",
+  meetDate: "2027-01-03T18:00:00+10:30",
   meetLabel: "until I get to hug you again",
   meetArrived: "You're here. Come here, my butterfly.",
 
